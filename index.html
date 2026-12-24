@@ -340,52 +340,6 @@
     }
     .fact-item .fact-value { font-size: 0.95rem; font-weight: 600; }
 
-    /* ── Services ── */
-    #services { background: var(--cream); }
-    .service-item {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-      align-items: center;
-      margin-bottom: 4rem;
-    }
-    .service-item:nth-child(even) { direction: rtl; }
-    .service-item:nth-child(even) > * { direction: ltr; }
-    .service-image {
-      position: relative;
-      overflow: hidden;
-      border-radius: 3px;
-      aspect-ratio: 4/5;
-      background: var(--border);
-    }
-    .service-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.3s ease;
-    }
-    .service-image:hover img { transform: scale(1.02); }
-    .service-content h3 { font-size: 1.35rem; margin-bottom: 0.75rem; color: var(--navy); }
-    .service-content p { font-size: 0.95rem; color: var(--light); line-height: 1.8; margin-bottom: 1.25rem; }
-    .service-cta {
-      display: inline-block;
-      font-family: 'Helvetica Neue', sans-serif;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 600;
-      border-bottom: 1px solid var(--gold);
-      padding-bottom: 1px;
-      transition: color 0.2s;
-    }
-    .service-cta:hover { color: #b5852e; border-color: #b5852e; }
-    @media (max-width: 900px) {
-      .service-item { grid-template-columns: 1fr; }
-      .service-item:nth-child(even) { direction: ltr; }
-      .service-image { max-width: 100%; }
-    }
-
     /* ── Roles ── */
     #roles { background: var(--mid); }
     .roles-grid {
@@ -758,6 +712,7 @@
   </button>
   <div class="nav-links">
     <a href="#about">About</a>
+    <a href="services.html">Services</a>
     <a href="news.html" target="_blank" rel="noopener noreferrer">News</a>
     <a href="#writing">Writing</a>
     <a href="#speaking">Speaking</a>
@@ -878,80 +833,6 @@
             </a>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Services ── -->
-<section id="services">
-  <div class="container">
-    <p class="section-label">Services</p>
-    <h2>How I Can Help</h2>
-    <div class="divider"></div>
-
-    <div class="service-item">
-      <div class="service-image">
-        <img src="images%20for%20website/Teaching/D04F1597-F898-4D9C-9EA7-8C9EBCCBD39C.jpeg" alt="Antoine teaching a class" />
-      </div>
-      <div class="service-content">
-        <h3>Teaching &amp; Education</h3>
-        <p>
-          I lead programs at TUM Venture Lab and guest lecture at universities worldwide on entrepreneurship, venture building, and AI. Whether you're developing curriculum, designing workshops, or seeking a speaker for your program, I bring real-world experience and proven teaching methods.
-        </p>
-        <a href="#contact" class="service-cta">Discuss Teaching Opportunities →</a>
-      </div>
-    </div>
-
-    <div class="service-item">
-      <div class="service-image">
-        <img src="images%20for%20website/Speaking/519745D0-35E4-420E-8368-F75D40D0AB12.jpeg" alt="Antoine speaking at a conference" />
-      </div>
-      <div class="service-content">
-        <h3>Speaking Engagements</h3>
-        <p>
-          I deliver keynotes and talks on entrepreneurship, AI adoption, and venture strategy to conferences, corporate events, and organizations. With experience speaking across Europe and beyond, I tailor my message to your audience and objectives.
-        </p>
-        <a href="#contact" class="service-cta">Book a Speaking Engagement →</a>
-      </div>
-    </div>
-
-    <div class="service-item">
-      <div class="service-image">
-        <img src="images%20for%20website/Speaking/15C3338B-6433-4E4D-923B-F9B65D251D7B_4_5005_c.jpeg" alt="Antoine in advisory meeting" />
-      </div>
-      <div class="service-content">
-        <h3>Startup Mentoring &amp; Advisory</h3>
-        <p>
-          I advise over 100 university-led startups at TUM Venture Lab and serve as a strategic advisor to growing companies. Whether you need help with fundraising strategy, product-market fit, or scaling operations, I bring hands-on experience from building and exiting GSX.
-        </p>
-        <a href="#contact" class="service-cta">Explore Advisory Opportunities →</a>
-      </div>
-    </div>
-
-    <div class="service-item">
-      <div class="service-image">
-        <img src="images%20for%20website/Podcast/CFE763EA-9DC8-4538-947D-3EBE20C29403.jpeg" alt="Antoine hosting Entrepreneurial Realities podcast" />
-      </div>
-      <div class="service-content">
-        <h3>Thought Leadership &amp; Content</h3>
-        <p>
-          Through my podcast, Substack, and media appearances, I share insights on entrepreneurship, AI, and venture building. I create content that resonates with founders, investors, and business leaders — and can help amplify your message too.
-        </p>
-        <a href="https://open.spotify.com/show/1r0vpcIZomm9W7ozp3qWLV" target="_blank" rel="noopener noreferrer" class="service-cta">Listen to Entrepreneurial Realities →</a>
-      </div>
-    </div>
-
-    <div class="service-item">
-      <div class="service-image">
-        <img src="images%20for%20website/Teaching/F2B064F6-39B1-42BB-807E-CE6839777515.jpeg" alt="Antoine collaborating with students" />
-      </div>
-      <div class="service-content">
-        <h3>Research &amp; Case Studies</h3>
-        <p>
-          My journey from startup founder to venture lab director has made me the subject of a Harvard Business School case study taught in MBA programs worldwide. I collaborate on research projects, case studies, and thought leadership initiatives in entrepreneurship and AI.
-        </p>
-        <a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=45734" target="_blank" rel="noopener noreferrer" class="service-cta">Read the HBS Case Study →</a>
       </div>
     </div>
   </div>
